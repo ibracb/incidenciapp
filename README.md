@@ -18,12 +18,6 @@
 
 IncidenciApp is an app that enables the property managers to manage issues reported by residents of a building. It offers a web interface for logging issues, viewing them filtered by status, assigning a technician to resolve them, and marking them as resolved.
 
-## Demo
-
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/9026bed7-0a61-49cd-91c4-742cdd2e601c" controls width="800"></video>
-</p>
-
 ## Project structure
 
 ```
