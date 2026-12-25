@@ -12,7 +12,6 @@
 ![WildFly](https://img.shields.io/badge/WildFly-20.0.1-red?style=flat)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4.x-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat&logo=docker&logoColor=white)
-![University of Murcia](https://img.shields.io/badge/University%20of%20Murcia-E03B23)
 
 ## Overview
 
